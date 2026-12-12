@@ -20,3 +20,48 @@ a2839.casalemedia.com
 phx.bmtrcs.com
 nodals.io
 pixel-580839345669.us-central1.run.app
+
+# --- polygon.com / Valnet ---
+# Valnet ad stack config (cdn.adsninja.ca is already in default lists)
+adsninja.ca
+# Valnet analytics beacons
+cdn.sentinelpro.com
+valnetv3.sentinelpro.com
+poly.matomo.cloud
+scribe.adforge.io
+# Ad-recovery / anti-adblock scripts (medium confidence on the cloudfront hosts)
+silo58.p7cloud.net
+ua.p7cloud.net
+location.p7cloud.net
+d15kdpgjg3unno.cloudfront.net
+dn6rwwtxa647p.cloudfront.net
+
+# --- header bidding / exchanges seen on polygon.com ---
+client.aps.amazon-adsystem.com
+config.aps.amazon-adsystem.com
+ep1.adtrafficquality.google
+ep2.adtrafficquality.google
+link.rubiconproject.com
+ex.ingage.tech
+cs.ingage.tech
+exchange.cootlogix.com
+sync.cootlogix.com
+exchange.omni-dex.io
+sync.omni-dex.io
+fast.nexx360.io
+monitoring.nexx360.io
+pbs-cs.yellowblue.io
+krk2.kargo.com
+pbs.optidigital.com
+scripts.opti-digital.com
+valnetbidder-d.openx.net
+cs.seedtag.com
+sync.richaudience.com
+trace.us.rtbwise.com
+go.mediagotechnology.com
+
+# --- ID-sync trackers seen on polygon.com ---
+idx.liadm.com
+check.analytics.rlcdn.com
+id.crwdcntrl.net
+ats-wrapper.privacymanager.io
